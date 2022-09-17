@@ -1,5 +1,3 @@
-# SecureBoot 安全引导下驱动模块启动
-
 参考：[How to sign things for Secure Boot](https://ubuntu.com/blog/how-to-sign-things-for-secure-boot) 
 
 前言：在 `SecureBoot` 安全引导启用的情况下，操作系统为了安全起见，无法启动未经过签名和不信任的内核驱动。所以，为了能够在 `SecureBoot` 启用的情况下正常启动内核驱动，一是要生成一个证书并让操作系统信任，二是要用该证书对驱动程序文件进行签名。
